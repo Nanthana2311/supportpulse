@@ -1,0 +1,28 @@
+{
+    "evaluated_on": "validation",
+    "train_tickets": 16535,
+    "validation_tickets": 3543,
+    "validation_bodies_repeated_in_train": 0,
+    "targets": {
+        "queue": {
+            "majority_class": {
+                "accuracy": 0.289,
+                "macro_f1": 0.0448
+            },
+            "tfidf_logistic_regression": {
+                "accuracy": 0.4965,
+                "macro_f1": 0.5047
+            }
+        },
+        "priority": {
+            "majority_class": {
+                "accuracy": 0.3929,
+                "macro_f1": 0.188
+            },
+            "tfidf_logistic_regression": {
+                "accuracy": 0.6111,
+                "macro_f1": 0.6027
+            }
+        }
+    }
+}

@@ -114,17 +114,44 @@ def main():
         "Tickets after removing empty or short bodies: "
         f"{after_short_text_removal:,}"
     )
+    # Remove tickets with duplicate bodies before creating the splits.
+    # This prevents the same message with a different subject from
+    # appearing in both training and evaluation datasets.
+    before_body_duplicates = len(df)
+    df = df.drop_duplicates(
+        subset=["body_clean"],
+        keep="first",
+    ).copy()
+    body_duplicates_removed = before_body_duplicates - len(df)
+
+    print(
+        "Duplicate ticket bodies removed: "
+        f"{body_duplicates_removed:,}"
+    )
 
     # Combine subject and body.
     df["text"] = df.apply(create_ticket_text, axis=1)
 
-    # Remove duplicates after cleaning.
-    before_duplicates = len(df)
-    df = df.drop_duplicates(subset=["text"], keep="first").copy()
-    duplicates_removed = before_duplicates - len(df)
+    # Remove any remaining tickets with identical combined text.
+    before_text_duplicates = len(df)
+    df = df.drop_duplicates(
+        subset=["text"],
+        keep="first",
+    ).copy()
+    text_duplicates_removed = before_text_duplicates - len(df)
 
-    print(f"Duplicates removed: {duplicates_removed:,}")
-    print(f"Final usable tickets: {len(df):,}")
+    total_duplicates_removed = (
+        body_duplicates_removed + text_duplicates_removed
+    )
+
+    print(
+        "Additional duplicate ticket texts removed: "
+        f"{text_duplicates_removed:,}"
+    )
+    print(
+        "Total duplicates removed: "
+        f"{total_duplicates_removed:,}"
+    )
 
     # Keep only columns needed for modelling and evaluation.
     model_df = df[
@@ -188,7 +215,9 @@ def main():
         "original_tickets": original_count,
         "english_tickets": english_count,
         "tickets_in_selected_queues": selected_queue_count,
-        "duplicates_removed": duplicates_removed,
+        "duplicate_bodies_removed": body_duplicates_removed,
+        "duplicate_texts_removed": text_duplicates_removed,
+        "total_duplicates_removed": total_duplicates_removed,
         "final_usable_tickets": len(model_df),
         "train_tickets": len(train_df),
         "validation_tickets": len(validation_df),

@@ -4,11 +4,13 @@
     "original_tickets": 61765,
     "english_tickets": 28261,
     "tickets_in_selected_queues": 28261,
-    "duplicates_removed": 4505,
-    "final_usable_tickets": 23698,
-    "train_tickets": 16588,
-    "validation_tickets": 3555,
-    "test_tickets": 3555,
+    "duplicate_bodies_removed": 4581,
+    "duplicate_texts_removed": 0,
+    "total_duplicates_removed": 4581,
+    "final_usable_tickets": 23622,
+    "train_tickets": 16535,
+    "validation_tickets": 3543,
+    "test_tickets": 3544,
     "selected_queues": [
         "Technical Support",
         "Product Support",
@@ -22,21 +24,21 @@
         "General Inquiry"
     ],
     "queue_counts": {
-        "Technical Support": 6849,
-        "Product Support": 4417,
-        "Customer Service": 3563,
-        "IT Support": 2829,
-        "Billing and Payments": 2414,
-        "Returns and Exchanges": 1169,
-        "Service Outages and Maintenance": 934,
-        "Sales and Pre-Sales": 722,
-        "Human Resources": 460,
-        "General Inquiry": 341
+        "Technical Support": 6829,
+        "Product Support": 4398,
+        "Customer Service": 3550,
+        "IT Support": 2823,
+        "Billing and Payments": 2406,
+        "Returns and Exchanges": 1168,
+        "Service Outages and Maintenance": 933,
+        "Sales and Pre-Sales": 717,
+        "Human Resources": 458,
+        "General Inquiry": 340
     },
     "priority_counts": {
-        "medium": 9727,
-        "high": 9140,
-        "low": 4831
+        "medium": 9699,
+        "high": 9114,
+        "low": 4809
     },
     "split_overlap": {
         "train_validation_overlap": 0,
