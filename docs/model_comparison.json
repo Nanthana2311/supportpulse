@@ -1,0 +1,52 @@
+{
+    "evaluated_on": "validation",
+    "selection_metric": "macro_f1",
+    "train_tickets": 16535,
+    "validation_tickets": 3543,
+    "targets": {
+        "queue": {
+            "best_model": "word_char_tfidf_linear_svm",
+            "best_macro_f1": 0.6424,
+            "models": {
+                "word_tfidf_logistic_regression": {
+                    "accuracy": 0.4965,
+                    "macro_f1": 0.5047
+                },
+                "word_tfidf_linear_svm": {
+                    "accuracy": 0.639,
+                    "macro_f1": 0.6384
+                },
+                "word_char_tfidf_logistic_regression": {
+                    "accuracy": 0.4948,
+                    "macro_f1": 0.4987
+                },
+                "word_char_tfidf_linear_svm": {
+                    "accuracy": 0.6382,
+                    "macro_f1": 0.6424
+                }
+            }
+        },
+        "priority": {
+            "best_model": "word_char_tfidf_linear_svm",
+            "best_macro_f1": 0.6759,
+            "models": {
+                "word_tfidf_logistic_regression": {
+                    "accuracy": 0.6111,
+                    "macro_f1": 0.6027
+                },
+                "word_tfidf_linear_svm": {
+                    "accuracy": 0.6833,
+                    "macro_f1": 0.673
+                },
+                "word_char_tfidf_logistic_regression": {
+                    "accuracy": 0.6105,
+                    "macro_f1": 0.603
+                },
+                "word_char_tfidf_linear_svm": {
+                    "accuracy": 0.6844,
+                    "macro_f1": 0.6759
+                }
+            }
+        }
+    }
+}
