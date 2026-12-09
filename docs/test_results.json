@@ -1,0 +1,102 @@
+{
+    "evaluated_on": "test",
+    "test_tickets": 3544,
+    "model_type": "word_char_tfidf_linear_svm",
+    "targets": {
+        "queue": {
+            "accuracy": 0.6337,
+            "macro_f1": 0.6175,
+            "per_class": {
+                "Billing and Payments": {
+                    "precision": 0.8365,
+                    "recall": 0.8504,
+                    "f1": 0.8434,
+                    "support": 361
+                },
+                "Customer Service": {
+                    "precision": 0.5548,
+                    "recall": 0.6079,
+                    "f1": 0.5801,
+                    "support": 533
+                },
+                "General Inquiry": {
+                    "precision": 0.7059,
+                    "recall": 0.4706,
+                    "f1": 0.5647,
+                    "support": 51
+                },
+                "Human Resources": {
+                    "precision": 0.6212,
+                    "recall": 0.6029,
+                    "f1": 0.6119,
+                    "support": 68
+                },
+                "IT Support": {
+                    "precision": 0.5457,
+                    "recall": 0.5637,
+                    "f1": 0.5545,
+                    "support": 424
+                },
+                "Product Support": {
+                    "precision": 0.5994,
+                    "recall": 0.5758,
+                    "f1": 0.5873,
+                    "support": 660
+                },
+                "Returns and Exchanges": {
+                    "precision": 0.5562,
+                    "recall": 0.5657,
+                    "f1": 0.5609,
+                    "support": 175
+                },
+                "Sales and Pre-Sales": {
+                    "precision": 0.4839,
+                    "recall": 0.5607,
+                    "f1": 0.5195,
+                    "support": 107
+                },
+                "Service Outages and Maintenance": {
+                    "precision": 0.6889,
+                    "recall": 0.6643,
+                    "f1": 0.6764,
+                    "support": 140
+                },
+                "Technical Support": {
+                    "precision": 0.69,
+                    "recall": 0.6624,
+                    "f1": 0.676,
+                    "support": 1025
+                }
+            }
+        },
+        "priority": {
+            "accuracy": 0.6772,
+            "macro_f1": 0.6671,
+            "per_class": {
+                "high": {
+                    "precision": 0.7086,
+                    "recall": 0.7217,
+                    "f1": 0.7151,
+                    "support": 1398
+                },
+                "low": {
+                    "precision": 0.63,
+                    "recall": 0.6016,
+                    "f1": 0.6155,
+                    "support": 733
+                },
+                "medium": {
+                    "precision": 0.669,
+                    "recall": 0.6723,
+                    "f1": 0.6707,
+                    "support": 1413
+                }
+            }
+        }
+    },
+    "model_latency": {
+        "tickets_timed": 200,
+        "median_ms": 4.32,
+        "p95_ms": 5.69
+    }
+}
