@@ -1,0 +1,46 @@
+{
+    "dataset": "Tobi-Bueck/customer-support-tickets",
+    "random_state": 42,
+    "original_tickets": 61765,
+    "english_tickets": 28261,
+    "tickets_in_selected_queues": 28261,
+    "duplicates_removed": 4505,
+    "final_usable_tickets": 23698,
+    "train_tickets": 16588,
+    "validation_tickets": 3555,
+    "test_tickets": 3555,
+    "selected_queues": [
+        "Technical Support",
+        "Product Support",
+        "Customer Service",
+        "IT Support",
+        "Billing and Payments",
+        "Returns and Exchanges",
+        "Service Outages and Maintenance",
+        "Sales and Pre-Sales",
+        "Human Resources",
+        "General Inquiry"
+    ],
+    "queue_counts": {
+        "Technical Support": 6849,
+        "Product Support": 4417,
+        "Customer Service": 3563,
+        "IT Support": 2829,
+        "Billing and Payments": 2414,
+        "Returns and Exchanges": 1169,
+        "Service Outages and Maintenance": 934,
+        "Sales and Pre-Sales": 722,
+        "Human Resources": 460,
+        "General Inquiry": 341
+    },
+    "priority_counts": {
+        "medium": 9727,
+        "high": 9140,
+        "low": 4831
+    },
+    "split_overlap": {
+        "train_validation_overlap": 0,
+        "train_test_overlap": 0,
+        "validation_test_overlap": 0
+    }
+}
